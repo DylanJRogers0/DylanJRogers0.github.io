@@ -563,12 +563,12 @@
       document.getElementById('nav-writing').addEventListener('click', function() { showPage('writing'); });
       document.getElementById('nav-wordmark').addEventListener('click', function() { showPage('about'); });
 
-      // Email obfuscation
-      var parts = ['dylan', '.', 'rogers', '@', 'g', '.', 'harvard', '.', 'edu'];
-var display = ['dylan', '.', 'rogers', '[at]', 'g', '.', 'harvard', '.', 'edu'].join('');
-      var addr = parts.join('');
-      var el = document.getElementById('email-link');
-      if (el) { el.textContent = display; el.href = 'mailto:' + addr; }
+       // Email obfuscation
+        var parts = ['dylanjrogers0', '@', 'gmail', '.', 'com'];
+        var display = ['dylanjrogers0', '[at]', 'gmail', '.', 'com'].join('');
+        var addr = parts.join('');
+        var el = document.getElementById('email-link');
+        if (el) { el.textContent = display; el.href = 'mailto:' + addr; }
 
     });
 
